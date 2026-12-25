@@ -17,6 +17,7 @@ jobs:
           gradle-version: '8.9'
       - name: Build debug APK
         run: gradle assembleDebug
+        
       - uses: actions/upload-artifact@v4
         with:
           name: YadHormoz-Native-debug-apk
